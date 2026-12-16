@@ -1,0 +1,13 @@
+{
+  "pessoas": [
+    {"nome": "Ana", "pais": "Brasil", "cidade": "Belém", "fuso": -3,
+     "idiomas": ["português", "inglês"], "interesses": ["cinema", "fotografia"],
+     "oferece": ["aulas de português"], "busca": ["conversa em coreano"]},
+    {"nome": "Min-Jun", "pais": "Coreia do Sul", "cidade": "Busan", "fuso": 9,
+     "idiomas": ["coreano", "inglês"], "interesses": ["cinema", "música"],
+     "oferece": ["conversa em coreano"], "busca": ["aulas de português"]},
+    {"nome": "Claire", "pais": "França", "cidade": "Lyon", "fuso": 1,
+     "idiomas": ["francês", "inglês"], "interesses": ["fotografia", "literatura"],
+     "oferece": ["clube de leitura"], "busca": ["aulas de português"]}
+  ]
+}
