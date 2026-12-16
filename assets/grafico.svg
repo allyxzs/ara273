@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="432" viewBox="0 0 760 432">
+<rect width="760" height="432" rx="18" fill="#171338"/>
+<text x="36" y="48" font-family="sans-serif" font-size="24" font-weight="bold" fill="#f5f0ff">ARA 273 · Conexões mais fortes</text>
+<text x="36" y="76" font-family="sans-serif" font-size="14" fill="#b9b0e8">27 conexões entre 8 países · simulação local</text>
+<text x="36" y="120" font-family="sans-serif" font-size="14" fill="#e8e2ff">Marina (Brasil) × Yuki (Japão)</text>
+<rect x="36" y="128" width="420" height="14" rx="7" fill="#2b2560"/>
+<rect x="36" y="128" width="399" height="14" rx="7" fill="#ffb224"/>
+<text x="447" y="141" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffb224">95</text>
+<text x="36" y="172" font-family="sans-serif" font-size="14" fill="#e8e2ff">Amina (Marrocos) × Priya (Índia)</text>
+<rect x="36" y="180" width="420" height="14" rx="7" fill="#2b2560"/>
+<rect x="36" y="180" width="361" height="14" rx="7" fill="#ffb224"/>
+<text x="409" y="193" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffb224">86</text>
+<text x="36" y="224" font-family="sans-serif" font-size="14" fill="#e8e2ff">Yuki (Japão) × Lukas (Alemanha)</text>
+<rect x="36" y="232" width="420" height="14" rx="7" fill="#2b2560"/>
+<rect x="36" y="232" width="344" height="14" rx="7" fill="#ffb224"/>
+<text x="392" y="245" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffb224">82</text>
+<text x="36" y="276" font-family="sans-serif" font-size="14" fill="#e8e2ff">Amina (Marrocos) × Tomás (Argentina)</text>
+<rect x="36" y="284" width="420" height="14" rx="7" fill="#2b2560"/>
+<rect x="36" y="284" width="319" height="14" rx="7" fill="#ffb224"/>
+<text x="367" y="297" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffb224">76</text>
+<text x="36" y="328" font-family="sans-serif" font-size="14" fill="#e8e2ff">Marina (Brasil) × Diego (México)</text>
+<rect x="36" y="336" width="420" height="14" rx="7" fill="#2b2560"/>
+<rect x="36" y="336" width="302" height="14" rx="7" fill="#ffb224"/>
+<text x="350" y="349" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffb224">72</text>
+<text x="36" y="380" font-family="sans-serif" font-size="14" fill="#e8e2ff">Marina (Brasil) × Priya (Índia)</text>
+<rect x="36" y="388" width="420" height="14" rx="7" fill="#2b2560"/>
+<rect x="36" y="388" width="277" height="14" rx="7" fill="#ffb224"/>
+<text x="325" y="401" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffb224">66</text>
+</svg>
